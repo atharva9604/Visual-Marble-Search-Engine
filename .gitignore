@@ -1,0 +1,15 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/*.pyc
+
+# JavaScript
+frontend/node_modules/
+frontend/.next/
+
+# Generated vector data
+data/faiss_index/*.index
+data/metadata.json
+
+# Local environment
+frontend/.env.local
