@@ -13,3 +13,9 @@ data/metadata.json
 
 # Local environment
 frontend/.env.local
+
+# NPM cache
+.npm-cache/
+
+# Logs
+*.log
